@@ -1,0 +1,49 @@
+/* ===== Bookings table ===== */
+.booking-table {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  font-size: 14px;
+}
+
+.booking-table th {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+  white-space: nowrap;
+}
+
+.booking-table td {
+  vertical-align: middle;
+}
+
+/* small fixed-size image */
+.booking-table img.booking-thumb {
+  width: 64px !important;
+  height: 44px !important;
+  max-width: 64px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.booking-table .booking-title {
+  font-weight: 600;
+}
+
+/* keep location, date and status on one line */
+.booking-table td:nth-child(2),
+.booking-table td:nth-child(3),
+.booking-table td:nth-child(4) {
+  white-space: nowrap;
+}
+
+/* buttons side by side, same size */
+.booking-table td:last-child .btn {
+  white-space: nowrap;
+  min-width: 110px;
+}
+
+.booking-table .selected-row > td {
+  background-color: #eef4ff;
+}
